@@ -1,0 +1,89 @@
+:root {
+    --bg-color: #1a1a1a;       
+    --calc-bg: #2d2d2d;       
+    --display-bg: #1c1c1c;    
+    --text-light: #f5f5f5;    
+    --btn-num-bg: #404040;    
+    --btn-num-hover: #505050; 
+    --btn-op-bg: #ff9f43;     
+    --btn-op-hover: #ffaf60;  
+    --btn-spec-bg: #a5a5a5;   
+    --btn-spec-hover: #d4d4d4; 
+    --shadow: 0 10px 30px rgba(0,0,0,0.5); 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--bg-color);
+    color: var(--text-light);
+}
+
+.calculator {
+    background-color: var(--calc-bg);
+    width: 320px;
+    padding: 20px;
+    border-radius: 25px; 
+    box-shadow: var(--shadow);
+}
+
+.display {
+    background-color: var(--display-bg);
+    color: var(--text-light);
+    width: 100%;
+    height: 80px;
+    border: none;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    font-size: 3rem; 
+    text-align: right; 
+    font-weight: 300;
+    outline: none; 
+    overflow: hidden; 
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    grid-gap: 12px; 
+}
+
+.btn {
+    height: 60px;
+    border: none;
+    border-radius: 50%; 
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    user-select: none; 
+}
+
+.btn:active {
+    transform: scale(0.95); 
+}
+
+.btn-num { background-color: var(--btn-num-bg); color: var(--text-light); }
+.btn-num:hover { background-color: var(--btn-num-hover); }
+
+.btn-op { background-color: var(--btn-op-bg); color: white; font-size: 1.8rem; font-weight: bold; }
+.btn-op:hover { background-color: var(--btn-op-hover); }
+
+.btn-spec { background-color: var(--btn-spec-bg); color: #1a1a1a; }
+.btn-spec:hover { background-color: var(--btn-spec-hover); }
+
+.span-2 {
+    grid-column: span 2;
+    border-radius: 30px; 
+    text-align: left;
+    padding-left: 25px;
+}
